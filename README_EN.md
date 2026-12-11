@@ -15,7 +15,7 @@ The project began with 45 communication cards. One distinction shaped the design
 
 ## Try it
 
-In Doubao Work, open 插件·技能 → 添加 → 与豆包对话新建技能. Download and extract the repository, supply the skill files and ask Doubao to preserve `SKILL.md` and `references/` in their original layout. Other tools that support directory-based skills can load the repository folder.
+Download and extract the repository. In a tool that supports directory-based skills, load the folder containing `SKILL.md` and keep the `references/` directory alongside it.
 
 > The designer sits in another department. The event is Friday and the printer closes orders at noon Thursday. The designer acknowledged my message but gave no date. How can I settle the schedule today without calling them out in the group chat?
 
