@@ -1,0 +1,7 @@
+interface:
+  display_name: "已读乱回"
+  short_description: "先弄清跟谁谈，再决定怎么推进"
+  default_prompt: "使用 $yidu-luanhui 帮我看看这段沟通，下一步该怎么做。"
+
+policy:
+  allow_implicit_invocation: true
